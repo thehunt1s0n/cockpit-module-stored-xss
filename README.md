@@ -1,0 +1,1 @@
+# cockpithq-module-stored-xss
