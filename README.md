@@ -4,6 +4,17 @@
 
 Stored XSS in Content module via unescaped asset field metadata (_modified) in field-asset.js table/preview renderer (CWE-79/CWE-83)
 
+
+## Disclosure & Acknowledgment
+
+An email reporting this vulnerability was sent to the Cockpit developers on October 30, 2026, following the project's [Security Policy](https://github.com/Cockpit-HQ/Cockpit/security).
+
+The issue was subsequently remediated by the developer. However, I was not credited or acknowledged as the vulnerability finder.
+
+Proof:
+
+![Evidence](evidence/image8.png)
+
 ## Walkthrough
 
 ### Root Cause:
