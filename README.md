@@ -1,4 +1,4 @@
-# cockpithq-module-stored-xss
+# cockpit-module-stored-xss
 
 ## Summary
 
