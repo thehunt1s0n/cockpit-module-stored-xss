@@ -4,7 +4,7 @@
 
 Stored XSS in Content module via unescaped asset field metadata (_modified) in field-asset.js table/preview renderer (CWE-79/CWE-83)
 
-Affected version: [v2.14.1](https://github.com/Cockpit-HQ)
+Affected version: [v2.14.1](https://github.com/Cockpit-HQ/Cockpit)
 
 ## Disclosure & Acknowledgment
 
